@@ -30,3 +30,5 @@ Data yang dipakai seluruhnya contoh fiktif Setia Digital. Tidak ada data klien, 
 ## Disclosure
 
 Dibangun dengan bantuan AI untuk portofolio Setia Digital. Angka harga pada dokumen contoh mengikuti paket sample dan bukan janji hasil penjualan.
+---
+Built AI-assisted, then reviewed and tested by Indra Setiawan, Setia Digital, Banyuwangi, Indonesia. Portfolio sample with fictional data only, not client work. 6 of 6 tests passed, golden accuracy 5 of 5.
